@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="./assets/avatar.gif" width="64" alt="Poyraz" align="center" /> Hi there, I'm <i>Poyraz</i></h1>
+<h1><img src="./assets/avatar.gif" width="64" alt="Poyraz" align="absmiddle" /> Hi there, I'm <i>Poyraz</i></h1>
 
 A **Full Stack Developer** chillin' in Ankara, Türkiye at [Omedya](https://www.omedya.com.tr)<br/>
 Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.com) — turning coffee into commits, and commits into kingdoms 👑
