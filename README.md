@@ -38,7 +38,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <a href="https://commitkingdom.com"><img src="https://img.shields.io/badge/web-commitkingdom.com-E21B23?style=flat-square&labelColor=0B0B0D&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAuMiIgZmlsbD0iI0UyMUIyMyIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1vcGFjaXR5PSIuOTUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC4yIiByeT0iOS40Ii8%2BPHBhdGggZD0iTTIuNiAxMmgxOC44TTQuMyA3aDE1LjRNNC4zIDE3aDE1LjQiLz48L2c%2BPC9zdmc%2B" alt="Website" /></a>
     </td>
     <td width="58%">
-      <a href="https://commitkingdom.com"><img src="./assets/commit-kingdom.webp?v=2" alt="Commit Kingdom" /></a>
+      <a href="https://commitkingdom.com"><img src="./assets/commit-kingdom.webp?v=3" alt="Commit Kingdom" /></a>
     </td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <img src="https://img.shields.io/badge/iOS_%C2%B7_Android_%C2%B7_Web-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNSIgeT0iMS41IiB3aWR0aD0iMTQiIGhlaWdodD0iMjEiIHJ4PSI0IiBmaWxsPSIjRTIxQjIzIi8%2BPHJlY3QgeD0iNy4yIiB5PSI0LjQiIHdpZHRoPSI5LjYiIGhlaWdodD0iMTMuNCIgcng9IjEuNiIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOSIvPjxyZWN0IHg9IjEwIiB5PSIxOS4zIiB3aWR0aD0iNCIgaGVpZ2h0PSIxLjQiIHJ4PSIuNyIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg%3D%3D" alt="Platforms" />
     </td>
     <td width="58%">
-      <a href="https://targiz.com"><img src="./assets/targiz.webp?v=2" alt="Targiz" /></a>
+      <a href="https://targiz.com"><img src="./assets/targiz.webp?v=3" alt="Targiz" /></a>
     </td>
   </tr>
 </table>
@@ -69,7 +69,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <a href="https://www.npmjs.com/package/poyraz-ui"><img src="https://img.shields.io/npm/d18m/poyraz-ui?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI0UyMUIyMyIvPjxwYXRoIGQ9Ik0xMiA2LjJ2OC4ybS0zLjYtMy42TDEyIDE0LjRsMy42LTMuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTcgMTcuNmgxMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&label=downloads&labelColor=0B0B0D&color=E21B23" alt="downloads" /></a>
     </td>
     <td width="40%">
-      <a href="https://ui.poyrazavsever.com"><img src="./assets/poyraz-ui.webp?v=2" alt="Poyraz UI" /></a>
+      <a href="https://ui.poyrazavsever.com"><img src="./assets/poyraz-ui.webp?v=3" alt="Poyraz UI" /></a>
     </td>
   </tr>
   <tr>
@@ -82,7 +82,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <a href="https://www.npmjs.com/package/better-payment"><img src="https://img.shields.io/npm/d18m/better-payment?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI0UyMUIyMyIvPjxwYXRoIGQ9Ik0xMiA2LjJ2OC4ybS0zLjYtMy42TDEyIDE0LjRsMy42LTMuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTcgMTcuNmgxMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&label=downloads&labelColor=0B0B0D&color=E21B23" alt="downloads" /></a>
     </td>
     <td width="40%">
-      <a href="https://better-payment.czaylabs.com"><img src="./assets/better-payment.webp?v=2" alt="Better Payment" /></a>
+      <a href="https://better-payment.czaylabs.com"><img src="./assets/better-payment.webp?v=3" alt="Better Payment" /></a>
     </td>
   </tr>
 </table>
