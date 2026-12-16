@@ -43,10 +43,7 @@
     <img src="https://img.shields.io/badge/-%20?style=social&amp;logo=gitea" alt="Gitea" />
   </a>
 
-  <img src="https://img.shields.io/github/stars/poyrazavsever" alt="GitHub Stars" />
-
+  <img src="https://img.shields.io/github/stars/poyrazavsever" alt="GitHub Stars" />  [![Gitscout](https://gitscout.io/badge/poyrazavsever.svg)](https://gitscout.io/u/poyrazavsever)
 </div>
 
-</br>
-
-[![Commit Kingdom](https://api.commitkingdom.com/cards/AbNDadj7cPYzUIhSC3ngYKwe.svg?period=day&style=badge&lang=tr)](https://commitkingdom.com)  [![Gitscout](https://gitscout.io/badge/poyrazavsever.svg)](https://gitscout.io/u/poyrazavsever)
+[![Commit Kingdom](https://api.commitkingdom.com/cards/AbNDadj7cPYzUIhSC3ngYKwe.svg?period=day&style=badge&lang=tr)](https://commitkingdom.com)
