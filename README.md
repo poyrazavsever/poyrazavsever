@@ -34,12 +34,12 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
 
 </div>
 
-<h2><img src="./assets/icons/projects.png" width="32" align="center" alt="" /> Projects</h2>
+<h2><img src="./assets/icons/projects.png" width="32" align="absmiddle" alt="" /> Projects</h2>
 
 <table>
   <tr>
     <td width="42%">
-      <h3><img src="./assets/icons/commit-kingdom.png" width="26" align="center" alt="" /> <a href="https://commitkingdom.com">Commit Kingdom</a></h3>
+      <h3><img src="./assets/icons/commit-kingdom.png" width="26" align="absmiddle" alt="" /> <a href="https://commitkingdom.com">Commit Kingdom</a></h3>
       <i>Learn, code & grow your kingdom.</i><br/><br/>
       Short coding lessons, real code tracked from your own editor (VS Code, Cursor, Claude Code…) and a community that answers. The code you write becomes your kingdom's power.
       <br/><br/>
@@ -53,7 +53,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
   </tr>
   <tr>
     <td width="42%">
-      <h3><img src="./assets/icons/targiz.png" width="26" align="center" alt="" /> <a href="https://targiz.com">Targiz</a></h3>
+      <h3><img src="./assets/icons/targiz.png" width="26" align="absmiddle" alt="" /> <a href="https://targiz.com">Targiz</a></h3>
       <i>The future of farming, in your hands.</i><br/><br/>
       Field tracking, weather & satellite observation, risk alerts, a context-aware AI assistant and verified support discovery — for farmers and agricultural engineers in Türkiye.
       <br/><br/>
@@ -66,12 +66,12 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
   </tr>
 </table>
 
-<h2><img src="./assets/icons/ecosystem.png" width="32" align="center" alt="" /> Ecosystem</h2>
+<h2><img src="./assets/icons/ecosystem.png" width="32" align="absmiddle" alt="" /> Ecosystem</h2>
 
 <table>
   <tr>
     <td width="60%">
-      <h3><img src="./assets/icons/poyraz-ui.png" width="26" align="center" alt="" /> <a href="https://ui.poyrazavsever.com">Poyraz UI</a> <code>poyraz-ui</code></h3>
+      <h3><img src="./assets/icons/poyraz-ui.png" width="26" align="absmiddle" alt="" /> <a href="https://ui.poyrazavsever.com">Poyraz UI</a> <code>poyraz-ui</code></h3>
       <i>The Compact UI Kit for React</i><br/>
       50+ minimal React components — clean borders, no shadows, dark mode ready. Install from npm or own the source via the shadcn registry.
       <br/><br/>
@@ -84,7 +84,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
   </tr>
   <tr>
     <td width="60%">
-      <h3><img src="./assets/icons/better-payment.png" width="26" align="center" alt="" /> <a href="https://better-payment.czaylabs.com">Better Payment</a> <code>better-payment</code></h3>
+      <h3><img src="./assets/icons/better-payment.png" width="26" align="absmiddle" alt="" /> <a href="https://better-payment.czaylabs.com">Better Payment</a> <code>better-payment</code></h3>
       <i>One Type-Safe API for Turkish Payments</i><br/>
       iyzico, PayTR, Parampos, Sipay and major Turkish banks behind one config and one result shape — verified 3D Secure callbacks, zero dependencies, Node.js & edge.
       <br/><br/>
