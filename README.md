@@ -5,30 +5,20 @@
 A **Full Stack Developer** chillin' in Ankara, Türkiye at [Omedya](https://www.omedya.com.tr)<br/>
 Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.com) — turning coffee into commits, and commits into kingdoms 👑
 
-<img src="https://img.shields.io/badge/%F0%9F%92%BB-Full_Stack_Developer-ffffff?style=flat-square&labelColor=000000" alt="Full Stack Developer" />
-<a href="https://github.com/poyrazavsever?tab=followers"><img src="https://img.shields.io/github/followers/poyrazavsever?style=flat-square&logo=github&logoColor=white&label=followers&labelColor=000000&color=f5c542" alt="GitHub followers" /></a>
-<a href="https://github.com/poyrazavsever?tab=repositories"><img src="https://img.shields.io/github/stars/poyrazavsever?style=flat-square&logo=github&logoColor=white&label=stars&labelColor=000000&color=a855f7" alt="GitHub stars" /></a>
+<a href="https://yazilimadair.substack.com/"><img src="https://img.shields.io/badge/-%20?style=social&logo=substack" alt="Substack" /></a>
+<a href="https://www.youtube.com/@poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=youtube" alt="YouTube" /></a>
+<a href="https://instagram.com/poyraz_avsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=instagram&logoColor=%23E4405F" alt="Instagram" /></a>
+<a href="https://poyrazavsever.com"><img src="https://img.shields.io/badge/-%20?style=social&logo=googlechrome&logoColor=%234285F4" alt="Website" /></a>
+<a href="mailto:poyrazavsever@gmail.com"><img src="https://img.shields.io/badge/-%20?style=social&logo=gmail&logoColor=%23EA4335" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/poyrazavsever/"><img src="https://img.shields.io/badge/-%20?style=social&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDEyOCAxMjgiPjxwYXRoIGZpbGw9IiMwMDc2YjIiIGQ9Ik0xMTYgM0gxMmE4LjkxIDguOTEgMCAwIDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAgMCA5IDguNzhoMTA0YTguOTMgOC45MyAwIDAgMCA5LTguODFWMTEuNzdBOC45MyA4LjkzIDAgMCAwIDExNiAzIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIxLjA2IDQ4LjczaDE4LjExVjEwN0gyMS4wNnptOS4wNi0yOWExMC41IDEwLjUgMCAxIDEtMTAuNSAxMC40OWExMC41IDEwLjUgMCAwIDEgMTAuNS0xMC40OW0yMC40MSAyOWgxNy4zNnY4aC4yNGMyLjQyLTQuNTggOC4zMi05LjQxIDE3LjEzLTkuNDFDMTAzLjYgNDcuMjggMTA3IDU5LjM1IDEwNyA3NXYzMkg4OC44OVY3OC42NWMwLTYuNzUtLjEyLTE1LjQ0LTkuNDEtMTUuNDRzLTEwLjg3IDcuMzYtMTAuODcgMTVWMTA3SDUwLjUzeiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
+<a href="https://medium.com/@poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=medium&logoColor=000000" alt="Medium" /></a>
+<a href="https://x.com/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=x&logoColor=000000" alt="X" /></a>
+<a href="https://behance.net/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=behance&logoColor=%231769FF" alt="Behance" /></a>
+<a href="https://buymeacoffee.com/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=buymeacoffee&logoColor=%23FFDD00" alt="Buy Me a Coffee" /></a>
+<a href="https://git.poyrazavsever.com/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=gitea" alt="Gitea" /></a>
+<img src="https://img.shields.io/github/stars/poyrazavsever?style=social" alt="GitHub Stars" />
+
 <br/>
-<a href="https://yazilimadair.substack.com/"><img src="https://img.shields.io/badge/Substack-000000?style=flat-square&logo=substack&logoColor=white" alt="Substack" /></a>
-<a href="https://www.youtube.com/@poyrazavsever"><img src="https://img.shields.io/badge/YouTube-000000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://instagram.com/poyraz_avsever"><img src="https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/poyrazavsever/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMCAwLTkgOC44djEwNC40MmE4LjkxIDguOTEgMCAwIDAgOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwIDAgOS04LjgxVjExLjc3QTguOTMgOC45MyAwIDAgMCAxMTYgMyIvPjxwYXRoIGZpbGw9IiMwMDAiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMSAxLTEwLjUgMTAuNDlhMTAuNSAxMC41IDAgMCAxIDEwLjUtMTAuNDltMjAuNDEgMjloMTcuMzZ2OGguMjRjMi40MjAtNC41OCA4LjMyMC05LjQxIDE3LjEzMC05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
-<a href="https://x.com/poyrazavsever"><img src="https://img.shields.io/badge/poyrazavsever-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://medium.com/@poyrazavsever"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://behance.net/poyrazavsever"><img src="https://img.shields.io/badge/Behance-000000?style=flat-square&logo=behance&logoColor=white" alt="Behance" /></a>
-<a href="https://git.poyrazavsever.com/poyrazavsever"><img src="https://img.shields.io/badge/Gitea-000000?style=flat-square&logo=gitea&logoColor=white" alt="Gitea" /></a>
-<a href="https://poyrazavsever.com"><img src="https://img.shields.io/badge/poyrazavsever.com-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="mailto:poyrazavsever@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<br/>
-<a href="https://buymeacoffee.com/poyrazavsever"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-ffdd00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
-
-<br/><br/>
-
-<a href="https://commitkingdom.com"><img src="https://api.commitkingdom.com/cards/AbNDadj7cPYzUIhSC3ngYKwe.svg?period=day&style=badge&lang=tr" alt="Commit Kingdom" /></a>
-&nbsp;
-<a href="https://gitscout.io/u/poyrazavsever"><img src="https://gitscout.io/badge/poyrazavsever.svg" alt="Gitscout" /></a>
-
-<br/><br/>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
