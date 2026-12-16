@@ -20,16 +20,16 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/divider.svg?v=2" width="100%" alt="" />
 
 </div>
 
-<h2><img src="./assets/icons/projects.png" width="32" align="absmiddle" alt="" /> Projects</h2>
+<h2><img src="./assets/icons/projects.png?v=2" width="32" align="absmiddle" alt="" /> Projects</h2>
 
 <table>
   <tr>
     <td width="42%">
-      <h3><img src="./assets/icons/commit-kingdom.png" width="26" align="absmiddle" alt="" /> <a href="https://commitkingdom.com">Commit Kingdom</a></h3>
+      <h3><img src="./assets/icons/commit-kingdom.png?v=2" width="26" align="absmiddle" alt="" /> <a href="https://commitkingdom.com">Commit Kingdom</a></h3>
       <i>Learn, code & grow your kingdom.</i><br/><br/>
       Short coding lessons, real code tracked from your own editor (VS Code, Cursor, Claude Code…) and a community that answers. The code you write becomes your kingdom's power.
       <br/><br/>
@@ -38,12 +38,12 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <a href="https://commitkingdom.com"><img src="https://img.shields.io/badge/web-commitkingdom.com-E21B23?style=flat-square&labelColor=0B0B0D&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAuMiIgZmlsbD0iI0UyMUIyMyIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1vcGFjaXR5PSIuOTUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC4yIiByeT0iOS40Ii8%2BPHBhdGggZD0iTTIuNiAxMmgxOC44TTQuMyA3aDE1LjRNNC4zIDE3aDE1LjQiLz48L2c%2BPC9zdmc%2B" alt="Website" /></a>
     </td>
     <td width="58%">
-      <a href="https://commitkingdom.com"><img src="./assets/commit-kingdom.webp" alt="Commit Kingdom" /></a>
+      <a href="https://commitkingdom.com"><img src="./assets/commit-kingdom.webp?v=2" alt="Commit Kingdom" /></a>
     </td>
   </tr>
   <tr>
     <td width="42%">
-      <h3><img src="./assets/icons/targiz.png" width="26" align="absmiddle" alt="" /> <a href="https://targiz.com">Targiz</a></h3>
+      <h3><img src="./assets/icons/targiz.png?v=2" width="26" align="absmiddle" alt="" /> <a href="https://targiz.com">Targiz</a></h3>
       <i>The future of farming, in your hands.</i><br/><br/>
       Field tracking, weather & satellite observation, risk alerts, a context-aware AI assistant and verified support discovery — for farmers and agricultural engineers in Türkiye.
       <br/><br/>
@@ -51,17 +51,17 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <img src="https://img.shields.io/badge/iOS_%C2%B7_Android_%C2%B7_Web-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNSIgeT0iMS41IiB3aWR0aD0iMTQiIGhlaWdodD0iMjEiIHJ4PSI0IiBmaWxsPSIjRTIxQjIzIi8%2BPHJlY3QgeD0iNy4yIiB5PSI0LjQiIHdpZHRoPSI5LjYiIGhlaWdodD0iMTMuNCIgcng9IjEuNiIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOSIvPjxyZWN0IHg9IjEwIiB5PSIxOS4zIiB3aWR0aD0iNCIgaGVpZ2h0PSIxLjQiIHJ4PSIuNyIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg%3D%3D" alt="Platforms" />
     </td>
     <td width="58%">
-      <a href="https://targiz.com"><img src="./assets/targiz.webp" alt="Targiz" /></a>
+      <a href="https://targiz.com"><img src="./assets/targiz.webp?v=2" alt="Targiz" /></a>
     </td>
   </tr>
 </table>
 
-<h2><img src="./assets/icons/ecosystem.png" width="32" align="absmiddle" alt="" /> Ecosystem</h2>
+<h2><img src="./assets/icons/ecosystem.png?v=2" width="32" align="absmiddle" alt="" /> Ecosystem</h2>
 
 <table>
   <tr>
     <td width="60%">
-      <h3><img src="./assets/icons/poyraz-ui.png" width="26" align="absmiddle" alt="" /> <a href="https://ui.poyrazavsever.com">Poyraz UI</a> <code>poyraz-ui</code></h3>
+      <h3><img src="./assets/icons/poyraz-ui.png?v=2" width="26" align="absmiddle" alt="" /> <a href="https://ui.poyrazavsever.com">Poyraz UI</a> <code>poyraz-ui</code></h3>
       <i>The Compact UI Kit for React</i><br/>
       50+ minimal React components — clean borders, no shadows, dark mode ready. Install from npm or own the source via the shadcn registry.
       <br/><br/>
@@ -69,12 +69,12 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <a href="https://www.npmjs.com/package/poyraz-ui"><img src="https://img.shields.io/npm/d18m/poyraz-ui?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI0UyMUIyMyIvPjxwYXRoIGQ9Ik0xMiA2LjJ2OC4ybS0zLjYtMy42TDEyIDE0LjRsMy42LTMuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTcgMTcuNmgxMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&label=downloads&labelColor=0B0B0D&color=E21B23" alt="downloads" /></a>
     </td>
     <td width="40%">
-      <a href="https://ui.poyrazavsever.com"><img src="./assets/poyraz-ui.webp" alt="Poyraz UI" /></a>
+      <a href="https://ui.poyrazavsever.com"><img src="./assets/poyraz-ui.webp?v=2" alt="Poyraz UI" /></a>
     </td>
   </tr>
   <tr>
     <td width="60%">
-      <h3><img src="./assets/icons/better-payment.png" width="26" align="absmiddle" alt="" /> <a href="https://better-payment.czaylabs.com">Better Payment</a> <code>better-payment</code></h3>
+      <h3><img src="./assets/icons/better-payment.png?v=2" width="26" align="absmiddle" alt="" /> <a href="https://better-payment.czaylabs.com">Better Payment</a> <code>better-payment</code></h3>
       <i>One Type-Safe API for Turkish Payments</i><br/>
       iyzico, PayTR, Parampos, Sipay and major Turkish banks behind one config and one result shape — verified 3D Secure callbacks, zero dependencies, Node.js & edge.
       <br/><br/>
@@ -82,7 +82,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
       <a href="https://www.npmjs.com/package/better-payment"><img src="https://img.shields.io/npm/d18m/better-payment?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI0UyMUIyMyIvPjxwYXRoIGQ9Ik0xMiA2LjJ2OC4ybS0zLjYtMy42TDEyIDE0LjRsMy42LTMuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTcgMTcuNmgxMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&label=downloads&labelColor=0B0B0D&color=E21B23" alt="downloads" /></a>
     </td>
     <td width="40%">
-      <a href="https://better-payment.czaylabs.com"><img src="./assets/better-payment.webp" alt="Better Payment" /></a>
+      <a href="https://better-payment.czaylabs.com"><img src="./assets/better-payment.webp?v=2" alt="Better Payment" /></a>
     </td>
   </tr>
 </table>
