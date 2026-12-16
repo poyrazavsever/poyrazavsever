@@ -49,4 +49,4 @@
 
 </br>
 
-[![Commit Kingdom](https://api.commitkingdom.com/cards/AbNDadj7cPYzUIhSC3ngYKwe.svg?period=day&style=badge&lang=tr)](https://commitkingdom.com)
+[![Commit Kingdom](https://api.commitkingdom.com/cards/AbNDadj7cPYzUIhSC3ngYKwe.svg?period=day&style=badge&lang=tr)](https://commitkingdom.com)  [![Gitscout](https://gitscout.io/badge/poyrazavsever.svg)](https://gitscout.io/u/poyrazavsever)
