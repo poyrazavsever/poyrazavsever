@@ -72,6 +72,20 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
   </tr>
   <tr>
     <td width="60%">
+      <h3><img src="./assets/icons/drape-ui.png?v=1" width="26" align="absmiddle" alt="" /> <a href="https://drapeui.com">Drape UI</a> <code>drapeui</code></h3>
+      <i>Drape Any Design Over Your App</i><br/>
+      Turns a <code>DESIGN.md</code> into a working shadcn/ui theme in one command — light & dark colors, radius, motion and fonts. 90 ready-made designs, contrast checked, undo included.
+      <br/><br/>
+      <a href="https://www.npmjs.com/package/drapeui"><img src="https://img.shields.io/npm/v/drapeui?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0UyMUIyMyIgZD0iTTEyIDEuNiAyMS4yIDYuOHYxMC40TDEyIDIyLjQgMi44IDE3LjJWNi44eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjkiIGQ9Ik0xMiAzLjkgMTkgNy44IDEyIDExLjcgNSA3Ljh6Ii8%2BPHBhdGggZmlsbD0iIzAwMCIgZmlsbC1vcGFjaXR5PSIuMjgiIGQ9Ik0xMi45IDEzLjIgMTkuNCA5LjV2Ni45TDEyLjkgMjB6Ii8%2BPC9zdmc%2B&label=npm&labelColor=0B0B0D&color=E21B23" alt="npm" /></a>
+      <a href="https://www.npmjs.com/package/drapeui"><img src="https://img.shields.io/npm/d18m/drapeui?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI0UyMUIyMyIvPjxwYXRoIGQ9Ik0xMiA2LjJ2OC4ybS0zLjYtMy42TDEyIDE0LjRsMy42LTMuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTcgMTcuNmgxMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&label=downloads&labelColor=0B0B0D&color=E21B23" alt="downloads" /></a>
+      <a href="https://drapeui.com"><img src="https://img.shields.io/badge/web-drapeui.com-E21B23?style=flat-square&labelColor=0B0B0D&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAuMiIgZmlsbD0iI0UyMUIyMyIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1vcGFjaXR5PSIuOTUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC4yIiByeT0iOS40Ii8%2BPHBhdGggZD0iTTIuNiAxMmgxOC44TTQuMyA3aDE1LjRNNC4zIDE3aDE1LjQiLz48L2c%2BPC9zdmc%2B" alt="Website" /></a>
+    </td>
+    <td width="40%">
+      <a href="https://drapeui.com"><img src="./assets/drape-ui.webp?v=1" alt="Drape UI" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="60%">
       <h3><img src="./assets/icons/better-payment.png?v=3" width="26" align="absmiddle" alt="" /> <a href="https://better-payment.czaylabs.com">Better Payment</a> <code>better-payment</code></h3>
       <i>One Type-Safe API for Turkish Payments</i><br/>
       iyzico, PayTR, Parampos, Sipay and major Turkish banks behind one config and one result shape — verified 3D Secure callbacks, zero dependencies, Node.js & edge.
