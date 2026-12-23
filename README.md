@@ -16,7 +16,7 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
   <a href="https://www.linkedin.com/in/poyrazavsever/">linkedin</a> .
   <a href="https://www.behance.net/poyrazavsever">behance</a> .
   <a href="mailto:poyrazavsever@gmail.com">email</a> .
-  <a href="https://github.com/poyrazavsever/poyrazavsever/blob/main/llms.txt">llms.txt</a> .
+  <a href="https://www.poyrazavsever.com/llms.txt">llms.txt</a> .
   <a href="https://buymeacoffee.com/poyrazavsever">sponsor</a>
 </samp>
 
