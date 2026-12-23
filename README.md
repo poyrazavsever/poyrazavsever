@@ -14,8 +14,6 @@ Building [Targiz](https://targiz.com) & [Commit Kingdom](https://commitkingdom.c
 <a href="https://x.com/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=x&logoColor=000000" alt="X" /></a>
 <a href="https://behance.net/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=behance&logoColor=%231769FF" alt="Behance" /></a>
 <a href="https://buymeacoffee.com/poyrazavsever"><img src="https://img.shields.io/badge/-%20?style=social&logo=buymeacoffee&logoColor=%23FFDD00" alt="Buy Me a Coffee" /></a>
-<img src="https://img.shields.io/github/stars/poyrazavsever?style=social" alt="GitHub Stars" />
-
 <br/>
 
 <img src="./assets/divider.svg?v=2" width="100%" alt="" />
