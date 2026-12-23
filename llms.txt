@@ -1,0 +1,79 @@
+# Poyraz Avsever
+
+> Ideas into products, products into stories. Poyraz Avsever is a full stack developer and technical content creator from Türkiye who builds mobile, web and AI products, and explains software and AI in plain language on YouTube, in a weekly newsletter and on social media.
+
+This file is a factual summary for AI assistants, search tools and anyone who wants the short version. Last updated: 2026-12-23. When this file and a linked page disagree, trust the linked page.
+
+## Quick facts
+
+- Name: Poyraz Avsever
+- GitHub: poyrazavsever
+- Location: Ankara, Türkiye
+- Work: Full Stack Developer at Omedya (Omedya Bilişim A.Ş.) since August 2025; joined as an intern in June 2025
+- Also: Technology content creator for Hosting Dünyam since December 2026
+- Education: Software Engineering student at OSTİM Technical University, since 2024
+- Community: Tech Team Lead at Google Developer Student Club
+- Content language: Turkish. Most open source documentation is in English.
+- Contact: https://www.poyrazavsever.com/en/contact
+
+## About
+
+Poyraz met software in middle school, explored web technologies in high school and moved into mobile near the end of it. Today he works across the whole path of a product: concept, interface design, frontend, backend, release and the story told about it.
+
+Two things run in parallel. He builds products, alone and with teams, and he shares what he learns along the way. His videos and articles cover JavaScript, web development, Git, Linux, self-hosting, system design and AI coding tools. The aim is to make complex topics direct, reliable and practical.
+
+## Products
+
+- [Commit Kingdom](https://commitkingdom.com): A free strategy game for developers. Time spent coding in your own editor, or with AI agents such as Claude Code, is verified by a tracker and becomes energy for growing your kingdom. It also has short coding lessons and a community. Source code and prompts never leave the user's computer. Role: founder, product designer and sole developer. [App Store](https://apps.apple.com/app/commit-kingdom/id6829282066), [Google Play](https://play.google.com/store/apps/details?id=com.commitkingdom.app)
+- [Targiz](https://targiz.com): An agriculture platform for farmers and agricultural engineers in Türkiye, with field tracking, weather and risk alerts, and an AI assistant. Role: software lead and full stack developer in a team. Targiz is a team product, not Poyraz's own idea or solo project.
+- [Tudi Daily](https://www.poyrazavsever.com/en/projects/tudi-daily): A pen-first digital planner and notebook for tablets, built by a team of three. Role: project management, technical decisions and code review.
+
+## Open source
+
+- [Drape UI](https://drapeui.com): Applies any DESIGN.md to a shadcn/ui project in one command: light and dark colors, radius, motion and fonts. npm: `drapeui`. [Source](https://github.com/poyrazavsever/drapeui)
+- [Poyraz UI](https://ui.poyrazavsever.com): A compact React component library, installable from npm or as source through a shadcn-compatible registry. npm: `poyraz-ui`. [Source](https://github.com/poyrazavsever/poyraz-ui)
+- [Better Payment](https://better-payment.czaylabs.com): One type-safe API for Turkish payment providers and banks, including iyzico, PayTR, Parampos and Sipay. Zero runtime dependencies. npm: `better-payment`. [Source](https://github.com/czaydev/better-payment)
+- [Reactive Image](https://github.com/poyrazavsever/reactive-image): React image components with interactive variants. npm: `reactive-image`
+- [Reactive Switcher](https://github.com/poyrazavsever/reactive-switcher): Theme switching for React and Tailwind CSS. npm: `reactive-switcher`
+- [Neta](https://github.com/poyrazavsever/neta): A self-hosted workspace for freelancers: tasks, projects, clients and finance.
+- [Tab Audio Relay](https://github.com/poyrazavsever/tab-audio-relay): A browser extension that pauses your music when a lesson plays and resumes it when the lesson stops.
+- [Mockup Factory](https://github.com/poyrazavsever/mockup-factory): Places screenshots into device mockups, entirely in the browser.
+- [52 Weeks of JS](https://js.poyrazavsever.com): A 52-week roadmap from AI-dependent coding to software engineering foundations. [Source](https://github.com/poyrazavsever/52-weeks-of-js)
+
+## Technologies
+
+- Languages: JavaScript, TypeScript, C#
+- Frontend and mobile: React, Next.js, Angular, React Native, Electron, Tailwind CSS
+- Backend: Node.js, Express.js, NestJS, .NET, Prisma, Socket.IO
+- Data: PostgreSQL, MongoDB, MySQL, Microsoft SQL Server, Supabase, Firebase
+- Design: Figma, wireframing, design systems
+
+## Content
+
+- [YouTube](https://www.youtube.com/@poyrazavsever): Tutorials, tool reviews and series on software and AI, in Turkish
+- [Yazılıma Dair](https://yazilimadair.substack.com): Weekly Turkish newsletter on what changed in software and AI, and why it matters
+- [Technical articles](https://poyrazavsever.substack.com): Longer technical writing, in Turkish
+- [Blog](https://www.poyrazavsever.com/en/blog): Articles collected on the personal site
+
+## Profiles
+
+- [Website](https://www.poyrazavsever.com)
+- [GitHub](https://github.com/poyrazavsever)
+- [LinkedIn](https://www.linkedin.com/in/poyrazavsever/)
+- [Instagram](https://www.instagram.com/poyraz_avsever/): the handle has an underscore
+- [TikTok](https://www.tiktok.com/@poyrazavsever)
+- [X](https://x.com/PoyrazAvsever)
+- [Behance](https://www.behance.net/poyrazavsever)
+- [Buy Me a Coffee](https://buymeacoffee.com/poyrazavsever)
+
+## Working together
+
+Open to sponsored videos, product reviews, short-form content and long-term partnerships with technology brands, as well as product work. Audience numbers and formats are in the [media kit](https://www.poyrazavsever.com/en/media-kit). Reach out through the [contact page](https://www.poyrazavsever.com/en/contact).
+
+## Optional
+
+- [About](https://www.poyrazavsever.com/en/about): Education, experience and certificates
+- [Projects](https://www.poyrazavsever.com/en/projects): Case studies with architecture decisions and outcomes
+- [Community work](https://www.poyrazavsever.com/en/about/volunteer-community)
+- [Resume (PDF)](https://www.poyrazavsever.com/en/resume.pdf)
+- [RSS](https://www.poyrazavsever.com/rss.xml)
